@@ -4,7 +4,8 @@ The application demo's will be sent to your iOS devices via Test Flight (https:/
 
 A few notes on the application:
 * The code is being written in objective-c. Most of the frameworks being used are part of apple's UIKit, however I am also using some third-party frameworks, which are open source to speed up development. Will be providing a complete list on these third-party frameworks in a separate project setup document.
-* There will be only one application for both the patient and professional user types. The user interface will layout itself automatically based on the 
+* There will be only one application for both the patient and professional user types. The user interface will layout itself automatically based on the type of user.
+* If there is any input required on the layout, I will provide you with sample wire-frames to get comments before moving on to the coding of the sub-module.
 * The base iOS version will be 9.x and the application should be able to run on the most current version (11.x) as well. We should be able to downgrade to an earlier version, for example 8.x if need arises.
 * The application is being developed for the iPhone at the moment and it should be able to run on all currently available devices (5,5S,6,6Plus,7...and so on). We should be able to port it to iPad devices too without much effort and that shall be incorporated from the outset.
 * At present, there won't be any local storage in the application. Hence all data will be fetched via API calls - Possibly, once our first phase is out of the way, we could provide some sort of a synchronization mechanism between the app data store and the primary database on the cloud, hence please give this some thought.
@@ -17,7 +18,11 @@ Task No. | Task | Status | Completion Date | Actual Completion Date | Predecesso
 1.2 | Login/Logout | Completed | Sep 30, 2017
 1.3 | App Navigation | Completed | Oct 10, 2017
 1.4 | Dashboard/home screen | Completed | Oct 25, 2017
-1.5 | Doctor listing and search | Nov 7, 2017
-1.6 | Appointments (listing, management) | Nov 10, 2017 |-|1.5|Yes
+1.5 | Doctor listing and search | In progress | Nov 7, 2017
+1.6 | Appointments (listing, management) | In progress | Nov 10, 2017 |-|1.5|
+1.7 | Medical History | In progress | Nov 15, 2017 |-||YES
+1.8 | Discharge Notes | Nov 20, 2017 
+1.9 | Wallet | TBD
+1.10 | QR Code | TBD
 
 
