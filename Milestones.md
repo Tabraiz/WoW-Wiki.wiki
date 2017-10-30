@@ -22,7 +22,19 @@ Task No. | Task | Status | Completion Date | Actual Completion Date | Predecesso
 1.6 | Appointments (listing, management) | In progress | Nov 10, 2017 |-|1.5|
 1.7 | Medical History | In progress | Nov 15, 2017 |-||YES
 1.8 | Discharge Notes | Nov 20, 2017 
+1.9 | Profile Management | Nov 22, 2017
 1.9 | Wallet | TBD
 1.10 | QR Code | TBD
+**2** | **Professional Module**
+2.1 | Project Setup | Completed | Sep 25, 2017
+2.2 | Login/Logout || Nov 25, 2017
+2.3 | Navigation & Dashboard || Nov 27, 2017
+2.4 | Profile Management || Nov 27, 2017
+2.5 | Working Calendar || Nov 30, 2017
+2.6 | Services || Dec 2, 2017
+2.7 | Appointments || Dec 5, 2017
+2.8 | Pre/Post Appointment management || Dec 10, 2017
+2.9 | Other features TBD || Dec 15, 2017
 
+**Notes: **The timelines provided are a bit fluid at the moment, hopefully in a couple of weeks time, once you have the demos on your iPhones, we can re-work the timelines and ensure that everything is completed on dates agreed.
 
