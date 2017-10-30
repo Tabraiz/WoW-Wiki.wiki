@@ -12,4 +12,12 @@ A few notes on the application:
 ### Milestones
 Task No. | Task | Status | Completion Date | Actual Completion Date | Predecessors | Milestone
 -------- | -----| ------ | --------------- | ---------------------- | ------------ | ---------
-1 | 
+**1** | **Patient Module**
+1.1 | Project Setup | Completed | Sep 25, 2017
+1.2 | Login/Logout | Completed | Sep 30, 2017
+1.3 | App Navigation | Completed | Oct 10, 2017
+1.4 | Dashboard/home screen | Completed | Oct 25, 2017
+1.5 | Doctor listing and search | Nov 7, 2017
+1.6 | Appointments (listing, management) | Nov 10, 2017 |-|1.5|Yes
+
+
