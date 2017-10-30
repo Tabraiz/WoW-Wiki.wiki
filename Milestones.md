@@ -4,6 +4,12 @@ The application demo's will be sent to your iOS devices via Test Flight (https:/
 
 A few notes on the application:
 * The code is being written in objective-c. Most of the frameworks being used are part of apple's UIKit, however I am also using some third-party frameworks, which are open source to speed up development. Will be providing a complete list on these third-party frameworks in a separate project setup document.
+* There will be only one application for both the patient and professional user types. The user interface will layout itself automatically based on the 
 * The base iOS version will be 9.x and the application should be able to run on the most current version (11.x) as well. We should be able to downgrade to an earlier version, for example 8.x if need arises.
 * The application is being developed for the iPhone at the moment and it should be able to run on all currently available devices (5,5S,6,6Plus,7...and so on). We should be able to port it to iPad devices too without much effort and that shall be incorporated from the outset.
 * At present, there won't be any local storage in the application. Hence all data will be fetched via API calls - Possibly, once our first phase is out of the way, we could provide some sort of a synchronization mechanism between the app data store and the primary database on the cloud, hence please give this some thought.
+
+### Milestones
+Task No. | Task | Status | Completion Date | Actual Completion Date | Predecessors | Milestone
+-------- | -----| ------ | --------------- | ---------------------- | ------------ | ---------
+1 | 
